@@ -14,3 +14,4 @@
 * `station set [name]` -> marked as checked
 * `station new [name] [uri]`
 * `engine state set [state]` -> play, stop
+* `engine state get` -> reply: `[state]`
