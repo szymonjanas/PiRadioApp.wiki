@@ -7,7 +7,7 @@
 * `deleteHandler: /radio/delete` delete checked station, redirect to main page
 * `addHandler: /radio/add` add new station, redirect to main page
 
-### Server to engine command:
+### Server to engine commands:
 * `station get all` -> reply: stations [name] divided with space 
 * `station get current` -> reply: [name] [title] [uri]
 * `station remove [name]` 
