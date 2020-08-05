@@ -11,8 +11,11 @@
 * `sudo apt install libzmq5 libzmq3-dev`
 * `go get github.com/pebbe/zmq4`
 
+***
+
 ## Run
 * in project directory (where CMakeLists.txt is)
-* `mkdir build && cd build` - spare folder to build
-* `cmake .. && make` - build with cmake
-* `./PiRadioApp` - automaticaly 
+* `mkdir build && cd build` - spare folder to build,
+* `cmake .. && make` - build with cmake (compiling and linking),
+* `./PiRadioApp` - run application, \
+**In current version recompile is needed only when C++ files was changed!**
