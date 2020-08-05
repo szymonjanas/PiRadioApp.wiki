@@ -1,6 +1,17 @@
-## Launguages
+# Developement version installation guide:
+## Install
 ### Cpp
-### Golang
-## Dependencies
+* `sudo apt install g++ gcc cmake`
 ### Gstreamer
+* `sudo apt-get install libgstreamer1.0-0 gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-libav gstreamer1.0-doc gstreamer1.0-tools gstreamer1.0-x gstreamer1.0-alsa gstreamer1.0-gl gstreamer1.0-pulseaudio`
+### Golang
+* `sudo apt install golang`
 ### ZMQ
+* `sudo apt install libzmq5 libzmq3-dev`
+* `go get github.com/pebbe/zmq4`
+
+## Run
+* in project directory (where CMakeLists.txt is)
+* `mkdir build && cd build` - spare folder to build
+* `cmake .. && make` - build with cmake
+* `./PiRadioApp` - automaticaly 
