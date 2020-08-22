@@ -4,6 +4,7 @@
 * `stopHandler: /radio/api/stop` set state "stop" on engine, redirect to /radio
 * `setHandler: /radio/api/set` set station as checked, redirect to /radio
 * `submitHandler: /radio/api/submit` play checked station, redirect to /radio
+* `setsubmitHandler: /radio/api/setsubmit` set and play station, redirect to /radio
 * `deleteHandler: /radio/api/delete` delete checked station, redirect to /radio
 * `addHandler: /radio/api/add` add new station, redirect to /radio
 
