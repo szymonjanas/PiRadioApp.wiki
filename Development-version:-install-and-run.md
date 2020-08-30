@@ -20,4 +20,4 @@ _WARNING: Audio is not working on WSL!_
 * `mkdir build && cd build` - separate folder to build,
 * `cmake .. && make` - build with cmake (compiling and linking),
 * `./PiRadioApp` - run application, \
-**In current version recompile is needed only when C++ files was changed!**
+**In current version recompile is needed only when C++ files were changed!**
