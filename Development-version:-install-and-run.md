@@ -1,4 +1,6 @@
 **Installation guide for: Ubuntu, Mint, Raspbian.**
+
+_WARNING: Audio is not working on WSL!_
 # Developement version installation guide:
 ## Install
 ### Cpp
